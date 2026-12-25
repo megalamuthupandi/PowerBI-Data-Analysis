@@ -29,4 +29,4 @@ This project is developed using Microsoft Power BI to analyse data and present m
 3. Explore the interactive dashboard.
 
 ## Author
-[Your Name]
+Megala Muthupandi
